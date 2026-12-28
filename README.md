@@ -1,4 +1,4 @@
-# Hi, I'm Max Ritter 👋
+# Hi, I'm Max 👋
 
 I'm a **senior freelance software engineer and technical advisor** based near Munich, Germany. I work remotely with teams worldwide on AI, data platforms and cloud infrastructure.
 
