@@ -2,13 +2,13 @@
 
 I'm a **senior freelance software engineer and technical advisor** based near Munich, Germany. I work remotely with teams worldwide on AI, data platforms and cloud infrastructure.
 
-I take a **forward-deployed engineering** approach. I work directly with the people who use the software, build the first version alongside their engineers and stay involved through rollout and operation.
+What I like about **forward-deployed engineering** is working directly with the people who use the software. I advise teams on architecture and write the code alongside them.
 
 [Website](https://www.maxritter.net/) · [CV (PDF)](https://www.maxritter.net/max-ritter-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/rittermax/) · [Blog](https://maxritter.bloggi.co/)
 
 ## What I build
 
-- [**QualityLayer**](https://github.com/maxritter/qualitylayer) — A local-first platform for **software factories as code**. Teams define stages, checks and approval points in their repository. QualityLayer coordinates coding agents and records the evidence behind each change for human review.
+- [**QualityLayer**](https://github.com/maxritter/qualitylayer) — **Software factories as code.** Define the stages, checks and human approvals in your repository. QualityLayer runs locally, coordinates your coding agents and shows you what changed and which tests passed.
 - [**Bahnsparer**](https://github.com/maxritter/bahnsparer) — An open-source app for German rail travel. Compare fares and punctuality, set price alerts and follow your train live, all without an account.
 - [**DIY-Thermocam**](https://github.com/maxritter/diy-thermocam) — My bachelor's thesis grew into an open-source thermal camera you can build at home. I publish the hardware designs, firmware and desktop software.
 
