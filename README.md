@@ -2,13 +2,15 @@
 
 I'm a **senior freelance software engineer and technical advisor** based near Munich, Germany. I work remotely with teams worldwide on AI, data platforms and cloud infrastructure.
 
+I take a **forward-deployed engineering** approach. I work directly with the people who use the software, build the first version alongside their engineers and stay involved through rollout and operation.
+
 [Website](https://www.maxritter.net/) · [CV (PDF)](https://www.maxritter.net/max-ritter-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/rittermax/) · [Blog](https://maxritter.bloggi.co/)
 
 ## What I build
 
-- [**QualityLayer**](https://github.com/maxritter/qualitylayer) — A workflow for Claude Code and Codex. You approve the plan, one agent implements it and another checks the result.
-- [**Bahnsparer**](https://github.com/maxritter/bahnsparer) — A rail app that compares German train fares, tracks prices and shows how often a connection runs on time.
-- [**DIY-Thermocam**](https://github.com/maxritter/diy-thermocam) — My bachelor's thesis grew into an open-source thermal camera you can build at home.
+- [**QualityLayer**](https://github.com/maxritter/qualitylayer) — A local-first platform for **software factories as code**. Teams define stages, checks and approval points in their repository. QualityLayer coordinates coding agents and records the evidence behind each change for human review.
+- [**Bahnsparer**](https://github.com/maxritter/bahnsparer) — An open-source app for German rail travel. Compare fares and punctuality, set price alerts and follow your train live, all without an account.
+- [**DIY-Thermocam**](https://github.com/maxritter/diy-thermocam) — My bachelor's thesis grew into an open-source thermal camera you can build at home. I publish the hardware designs, firmware and desktop software.
 
 ## Tech stack
 
@@ -20,15 +22,35 @@ I'm a **senior freelance software engineer and technical advisor** based near Mu
 ![LangChain](assets/langchain.svg)
 ![LangGraph](assets/langgraph.svg)
 ![LiveKit](assets/livekit.svg)
+![Amazon Bedrock](assets/bedrock.svg)
 
-**Languages & frameworks**
+**Languages**
 
 ![Python](assets/python.svg)
 ![TypeScript](assets/typescript.svg)
+![JavaScript](assets/javascript.svg)
 ![Go](assets/go.svg)
+![Rust](assets/rust.svg)
 ![C++](assets/cplusplus.svg)
+![SQL](assets/sql.svg)
+
+**Backend & databases**
+
 ![FastAPI](assets/fastapi.svg)
+![Pydantic](assets/pydantic.svg)
+![Node.js](assets/nodedotjs.svg)
+![Bun](assets/bun.svg)
+![PostgreSQL](assets/postgresql.svg)
+![Redis](assets/redis.svg)
+![SQLite](assets/sqlite.svg)
+
+**Web, desktop & mobile**
+
 ![React](assets/react.svg)
+![Vite](assets/vite.svg)
+![Tailwind CSS](assets/tailwindcss.svg)
+![Electron](assets/electron.svg)
+![Capacitor](assets/capacitor.svg)
 
 **Data engineering**
 
@@ -36,16 +58,32 @@ I'm a **senior freelance software engineer and technical advisor** based near Mu
 ![Databricks](assets/databricks.svg)
 ![Apache Spark](assets/apachespark.svg)
 ![Airflow](assets/apacheairflow.svg)
-![PostgreSQL](assets/postgresql.svg)
+![Kafka](assets/apachekafka.svg)
+![DynamoDB](assets/amazondynamodb.svg)
 
-**Cloud & DevOps**
+**Cloud & infrastructure**
 
 ![AWS](assets/amazonwebservices.svg)
 ![Azure](assets/microsoftazure.svg)
 ![Google Cloud](assets/googlecloud.svg)
+![AWS CDK](assets/awscdk.svg)
 ![Terraform](assets/terraform.svg)
 ![Docker](assets/docker.svg)
 ![Kubernetes](assets/kubernetes.svg)
+
+**Testing & delivery**
+
+![Git](assets/git.svg)
+![GitHub Actions](assets/githubactions.svg)
+![pytest](assets/pytest.svg)
+![Vitest](assets/vitest.svg)
+![Playwright](assets/playwright.svg)
+
+**Observability**
+
+![OpenTelemetry](assets/opentelemetry.svg)
+![Prometheus](assets/prometheus.svg)
+![Grafana](assets/grafana.svg)
 
 **Machine learning & embedded systems**
 
