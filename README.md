@@ -2,8 +2,6 @@
 
 I'm a **senior freelance software engineer and technical advisor** based near Munich, Germany. I work remotely with teams worldwide on AI, data platforms and cloud infrastructure.
 
-At Boehringer Ingelheim, I build AI agents that turn questions into SQL. That means finding the right data for each question and making sure people only see what they have permission to access.
-
 [Website](https://www.maxritter.net/) · [CV (PDF)](https://www.maxritter.net/max-ritter-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/rittermax/) · [Blog](https://maxritter.bloggi.co/)
 
 ## What I build
