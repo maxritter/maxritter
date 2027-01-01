@@ -11,6 +11,7 @@ What I like about **forward-deployed engineering** is working directly with the 
 - [**QualityLayer**](https://github.com/maxritter/qualitylayer) — **Software factories as code.** Define the stages, checks and human approvals in your repository. QualityLayer runs locally, coordinates your coding agents and shows you what changed and which tests passed.
 - [**Bahnsparer**](https://github.com/maxritter/bahnsparer) — An open-source app for German rail travel. Compare fares and punctuality, set price alerts and follow your train live, all without an account.
 - [**DIY-Thermocam**](https://github.com/maxritter/diy-thermocam) — My bachelor's thesis grew into an open-source thermal camera you can build at home. I publish the hardware designs, firmware and desktop software.
+- [**Paperquiet**](https://paperquiet.app/) — A minimalist Android launcher with a plain text Home screen, timed haptic cues and per-app grayscale through Android Modes.
 
 ## Tech stack
 
@@ -31,6 +32,7 @@ What I like about **forward-deployed engineering** is working directly with the 
 ![JavaScript](assets/javascript.svg)
 ![Go](assets/go.svg)
 ![Rust](assets/rust.svg)
+![Kotlin](assets/kotlin.svg)
 ![C++](assets/cplusplus.svg)
 ![SQL](assets/sql.svg)
 
@@ -51,6 +53,7 @@ What I like about **forward-deployed engineering** is working directly with the 
 ![Tailwind CSS](assets/tailwindcss.svg)
 ![Electron](assets/electron.svg)
 ![Capacitor](assets/capacitor.svg)
+![Android](assets/android.svg)
 
 **Data engineering**
 
